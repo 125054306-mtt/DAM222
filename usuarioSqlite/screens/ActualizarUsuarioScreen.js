@@ -12,7 +12,7 @@ export default function ActualizarUsuarioScreen() {
   const actualizarUsuario = async () => {
     try {
       await editarUsuario(params.id, nombre, edad);
-      Alert.alert('Actualizado', 'Los cambios se guardaron en SQLite');
+      Alert.alert('Actualizado', 'Los cambios se guardaron');
       router.dismissAll();
     } catch (error) {
       Alert.alert('Error', error.message);

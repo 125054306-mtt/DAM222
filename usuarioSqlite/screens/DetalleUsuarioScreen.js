@@ -18,7 +18,7 @@ export default function DetalleUsuarioScreen() {
     try {
       await borrarUsuario(id);
       setModalVisible(false);
-      Alert.alert('Eliminado', 'El usuario fue eliminado de SQLite');
+      Alert.alert('Eliminado', 'El usuario fue eliminado');
       router.back();
     } catch (error) {
       setModalVisible(false);
